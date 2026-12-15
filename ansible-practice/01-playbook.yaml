@@ -1,6 +1,6 @@
 - name: ping the server
   # hosts: frontend # Which server you are connecting to
-  hosts: localhost # local server which is your current server
+  hosts: frontend # local server which is your current server
   # List of tasks/collections/modules
   tasks:
     - name: ping
