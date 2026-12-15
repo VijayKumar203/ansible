@@ -1,0 +1,21 @@
+{
+    "name": "vijay kumar",
+    "dob": "01-01-01",
+    "addresses": [
+        {
+            "type": "current",
+            "doono": "1-23",
+            "street": "gandhi nagar",
+            "city": "hyd",
+            "pin": 500039
+        },
+        {
+            "type": "permanent",
+            "doono": "1-23",
+            "street": "gandhi nagar",
+            "city": "hyd",
+            "pin": 500039
+        }
+    ],
+    "skills": ["java", "devops", "cloud"]
+}

@@ -1,0 +1,38 @@
+- name: "vijay kumar"
+  age: 21
+  dob: "01-01-01"
+  addresses: 
+    # Object
+  - doorNo: "4-32"
+    street: "Gandhi Nagar"
+    pin: 500039
+    type: "PERMANENT"
+    # Object
+  - doorNo: "4-32"
+    street: "Gandhi Nagar"
+    pin: 500039
+    type: "CURRENT"
+  skills:
+    - "Java"
+    - "DevOps"
+    - "Cloud"
+
+- name: "ramesh"
+  age: 21
+  dob: "01-01-01"
+  addresses: 
+    # Object
+  - doorNo: "4-32"
+    street: "Gandhi Nagar"
+    pin: 500039
+    type: "PERMANENT"
+    # Object
+  - doorNo: "4-32"
+    street: "Gandhi Nagar"
+    pin: 500039
+    type: "CURRENT"
+  skills:
+    - "Java"
+    - "DevOps"
+    - "Cloud"
+     
