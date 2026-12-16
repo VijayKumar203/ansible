@@ -1,23 +1,23 @@
-- name: conditions
-  hosts: local
-  connection: local
-  vars:
-    num: 8
-  tasks:
-  - name: check if number is less than 10 or not
-    ansible.builtin.debug:
-      msg: "Given number {{ num }} is less than 10"
-    when: num < 10
-
-# - name: check even number or not
+# - name: conditions
 #   hosts: local
 #   connection: local
-#   vars_prompt:
-#   - name: num
-#     prompt: Enter a number
-#     private: false
+#   vars:
+#     num: 8
 #   tasks:
-#   - name: print even or odd
+#   - name: check if number is less than 10 or not
 #     ansible.builtin.debug:
-#       msg: "The number is {{ num }} even"
-#     when: num < 20
+#       msg: "Given number {{ num }} is less than 10"
+#     when: num < 10
+
+- name: check even number or not
+  hosts: local
+  connection: local
+  vars_prompt:
+  - name: number
+    prompt: Enter a number ?
+    private: false
+  tasks:
+  - name: print even or odd
+    ansible.builtin.debug:
+      msg: "The number is {{ number }} even"
+    when: number < 20
