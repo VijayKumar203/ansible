@@ -4,7 +4,7 @@
   vars_prompt:
   - name: num
     prompt: Enter a number
-    # private: false
+    private: false # if line is not given then, default private yes will be taken
   tasks:
   - name: check if number is less than 10 or not
     ansible.builtin.debug:
