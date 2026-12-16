@@ -1,6 +1,6 @@
 - name: Data Types
   hosts: local
-  # connection: local
+  connection: local # this line will executes without ansible_user and ansible_password
   vars:
     COURSE: "DevOps with AWS" # String
     DURATION: 10 # Integer
@@ -23,3 +23,5 @@
 
 # list: []
 # map: {}
+
+# ansible-playbook -i inventory.ini 11-data-types.yaml
