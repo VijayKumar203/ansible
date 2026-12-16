@@ -1,5 +1,5 @@
 - name: play level variables
-  hosts: localhost
+  hosts: local
   # connection: localhost # Ansible is connecting to localhost
   # vars:
   #   COURSE: Ansible
