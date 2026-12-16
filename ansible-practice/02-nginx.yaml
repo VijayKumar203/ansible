@@ -1,5 +1,5 @@
 - name: install and start nginx
-  hosts: frontend
+  hosts: localhost
   become: yes # become is used to run the task as root user
   tasks:
   - name: install nginx
