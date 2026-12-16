@@ -1,0 +1,25 @@
+- name: Data Types
+  hosts: local
+  connection: local
+  vars:
+    COURSE: "DevOps with AWS" # String
+    DURATION: 10 # Integer
+    is_live: false # Boolean
+    # List
+    topics:
+      - Ansible
+      - Terraform
+      - Docker
+      - Kubernetes
+    tools: ["linux", "git", "shell", "ansible"]
+    # Dictionary or map
+    concepts:
+      cloud: AWS
+      cm: Ansible
+  tasks:
+  - name: print the course info
+    ansible.builtin.debug:
+      msg: "Course Name is: {{ COURSE }}, Duration: {{ DURATION }}, is it live or recording: {{ is_live }}, Topics: {{ topics }}, Tools: {{ tools }}, Concepts: {{ concepts }}"
+
+# list: []
+# map: {}
