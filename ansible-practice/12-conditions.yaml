@@ -20,4 +20,4 @@
   - name: print even or odd
     ansible.builtin.debug:
       msg: "The number is {{ num }} even"
-    when: (num % 2) == 0
+    when: num < 20
