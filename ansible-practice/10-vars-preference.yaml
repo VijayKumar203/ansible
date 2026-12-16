@@ -19,7 +19,7 @@
 # 1. args or command line
 # ansible-playbook -i inventory.ini -e ansible_user=ec2-user -e ansible_password=password -e "NAME=command_line" 10-vars-preference.yaml
 # 2. from task level
-# 3. files
+# 3. from files level
 # 4. prompt
 # 5. from play level
 # 6. inventory
