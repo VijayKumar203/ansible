@@ -1,6 +1,6 @@
 - name: Data Types
   hosts: local
-  connection: local
+  # connection: local
   vars:
     COURSE: "DevOps with AWS" # String
     DURATION: 10 # Integer
