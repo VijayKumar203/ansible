@@ -19,3 +19,5 @@
   - name: PLAY-02 and TASK-02
     ansible.builtin.debug:
       msg: "Hello from PLAY-02 and TASK-02"
+
+#  ansible-playbook -i inventory.ini -e ansible_user=ec2-user -e ansible_password=password 03-multi-play.yaml
