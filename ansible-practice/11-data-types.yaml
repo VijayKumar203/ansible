@@ -4,16 +4,16 @@
   vars:
     COURSE: "DevOps with AWS" # String
     DURATION: 10 # Integer
-    is_live: yes # Boolean
+    is_live: true # Boolean
     # List
     topics:
       - Ansible
       - Terraform
       - Docker
       - Kubernetes
-    tools: ["linux", "git", "shell", "ansible"]
+    tools: ['linux', 'git', 'shell', 'ansible']
     # Dictionary or map
-    concepts:
+    concepts: # {'cloud': 'AWS', 'cm': 'Ansible'}
       cloud: AWS
       cm: Ansible
   tasks:
