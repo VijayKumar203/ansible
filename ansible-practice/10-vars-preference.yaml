@@ -3,7 +3,6 @@
   connection: local
   vars:
     NAME: from play level
-  
   vars_prompt:
   - name: NAME
     prompt: What is your NAME?
