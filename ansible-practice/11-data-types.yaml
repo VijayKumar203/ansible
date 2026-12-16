@@ -4,7 +4,7 @@
   vars:
     COURSE: "DevOps with AWS" # String
     DURATION: 10 # Integer
-    is_live: false # Boolean
+    is_live: yes # Boolean
     # List
     topics:
       - Ansible
