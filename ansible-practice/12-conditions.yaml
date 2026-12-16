@@ -14,7 +14,7 @@
   connection: local
   vars_prompt:
   - name: number
-    prompt: Enter a number ?
+    prompt: Enter a number
     private: false
   tasks:
   - name: print even or odd
