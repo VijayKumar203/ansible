@@ -3,14 +3,12 @@
   connection: local
   vars:
     NAME: from play level
-
   vars_prompt:
   - name: NAME
     prompt: What is your NAME?
     private: false  
-
-  vars_files:
-  - course.yaml
+  # vars_files:
+  # - course.yaml
   tasks:
   - name: testing variables preference
     # vars:
