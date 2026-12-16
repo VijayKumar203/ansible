@@ -2,9 +2,9 @@
   hosts: local
   connection: local # Ansible is connecting to localhost
   vars:
-    COURSE: Ansible
-    DURATION: 10HRS
-    TRAINER: Vijay Kumar
+    # COURSE: Ansible
+    # DURATION: 10HRS
+    # TRAINER: Vijay Kumar
   tasks:
   - name: print the course info
     ansible.builtin.debug:
