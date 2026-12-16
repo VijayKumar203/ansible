@@ -2,9 +2,21 @@
   hosts: local
   connection: local
   vars:
-    number: 12
+    number: 10
   tasks:
   - name: check if number is less than 10 or not
     ansible.builtin.debug:
       msg: "Given number {{ number }} is less than 10"
     when: number < 10
+
+# - name: check even number or not
+#   hosts: local
+#   connection: local
+#   vars_prompt:
+#   - name: num
+#     prompt: Enter a number 
+#   tasks:
+#   - name: print even or odd
+#     ansible.builtin.debug:
+#       msg: "The number is {{ num }} even"
+#     when: num % 2 == 0
