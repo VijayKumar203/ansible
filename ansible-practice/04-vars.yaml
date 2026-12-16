@@ -1,7 +1,7 @@
 - name: play level variables
   hosts: local
   connection: local # Ansible is connecting to localhost
-  # vars:
+  vars:
   #   COURSE: Ansible
   #   DURATION: 10HRS
   #   TRAINER: Vijay Kumar
