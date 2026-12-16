@@ -14,9 +14,10 @@
   connection: local
   vars_prompt:
   - name: num
-    prompt: Enter a number 
+    prompt: Enter a number
+    private: false
   tasks:
   - name: print even or odd
     ansible.builtin.debug:
       msg: "The number is {{ num }} even"
-    when: num % 2 == 0
+    when: (num % 2) == 0
