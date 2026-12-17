@@ -1,6 +1,6 @@
 - name: Install pacakges
   hosts: frontend
-  connection: local
+  # connection: local
   become: yes
   tasks:
   - name: print pacakges Install or remove
