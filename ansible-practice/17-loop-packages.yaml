@@ -1,3 +1,13 @@
 - name: Install pacakges
   hosts: local
   connection: local
+  become: yes
+  tasks:
+  - name: print pacakges Install or remove
+    ansible.builtin.package:
+      name: "{{ item.name }}"
+      state: "{{ item.state }}"
+    loop:
+    - { name: 'nginx', state: 'absent' }
+    - { name: "python3", state: "present" }
+    - { name: "zip", state: "latest" }

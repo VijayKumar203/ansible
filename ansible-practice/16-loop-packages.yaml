@@ -3,7 +3,7 @@
   connection: local
   become: yes
   tasks:
-  - name: print names
+  - name: print Installed pacakges names
     ansible.builtin.package:
       name: "{{ item }}"
       state: latest
