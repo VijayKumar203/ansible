@@ -11,4 +11,4 @@
     - { name: 'nginx', state: 'absent' }
     - { name: "python3", state: "present" }
     - { name: "zip", state: "latest" }
-    - { name: "mysql", state: "remove" }
+    - { name: "mysql", state: "removed" }
