@@ -1,5 +1,5 @@
 - name: conditions
-  hosts: local
+  hosts: localhost
   connection: local
   vars_prompt:
   - name: num
@@ -13,7 +13,7 @@
 
 # To check even or odd number
 - name: check even number or not
-  hosts: local
+  hosts: localhost
   connection: local
   vars_prompt:
   - name: number
