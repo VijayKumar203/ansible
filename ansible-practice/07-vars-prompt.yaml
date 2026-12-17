@@ -13,4 +13,4 @@
     ansible.builtin.debug:
       msg: "Hello, Username is: {{ username }}, Password is: {{ password }}"
 
-#  ansible-playbook -i inventory.ini -e ansible_user=ec2-user -e ansible_password=password 07-vars-prompt.yaml
+#  ansible-playbook -i inventory.ini 07-vars-prompt.yaml

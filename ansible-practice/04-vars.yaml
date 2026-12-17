@@ -10,4 +10,4 @@
     ansible.builtin.debug:
       msg: "Course Name is: {{ COURSE }}, Duration: {{ DURATION }}, Trainer: {{ TRAINER }}"
 
-#  ansible-playbook -i inventory.ini -e ansible_user=ec2-user -e ansible_password=password 04-vars.yaml
+#  ansible-playbook 04-vars.yaml
