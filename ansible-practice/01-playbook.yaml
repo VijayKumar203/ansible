@@ -1,9 +1,11 @@
 - name: "ping the server"
-  # hosts: frontend # Which server you are connecting to
+  # hosts: frontend # Which server you are connecting to # inventory.ini file is required
   hosts: localhost # local server which is your current server
   # List of tasks/collections/modules
   tasks:
     - name: ping
       ansible.builtin.ping:
 
+# sudo dnf install ansible -y
+# ansible-playbook -i inventory.ini -e ansible_user=ec2-user -e ansible_password=password 01-playbook.yaml # to connect with other server
 # ansible-playbook 01-playbook.yaml
