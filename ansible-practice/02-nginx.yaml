@@ -13,4 +13,4 @@
       state: started
       enabled: yes
 
-#  ansible-playbook -i localhost -e ansible_user=ec2-user -e ansible_password=password 02-nginx.yaml
+#  ansible-playbook 02-nginx.yaml

@@ -1,7 +1,9 @@
 - name: "ping the server"
   # hosts: frontend # Which server you are connecting to
-  hosts: frontend # local server which is your current server
+  hosts: localhost # local server which is your current server
   # List of tasks/collections/modules
   tasks:
     - name: ping
       ansible.builtin.ping:
+
+# ansible-playbook 01-playbook.yaml
