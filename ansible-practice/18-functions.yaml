@@ -5,7 +5,7 @@
     technologies: DevOps, Linux, Shell, Ansible # string
     name: "Sivakumar reddy M"
     gmail: Info@GMAIL.COM
-    ipaddress: "365.168.0.362"
+    ipaddress: "255.168.0.162"
     # dictionary == map
     tags:
       Application: payment
