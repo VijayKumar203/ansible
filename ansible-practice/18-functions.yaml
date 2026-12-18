@@ -3,7 +3,7 @@
   connection: local
   vars:
     technologies: DevOps, Linux, Shell, Ansible # string
-    # name: "Sivakumar reddy M"
+    name: "Sivakumar reddy M"
     gmail: Info@GMAIL.COM
     ipaddress: "365.168.0.362"
     # dictionary == map
@@ -21,10 +21,10 @@
     ansible.builtin.debug:
       msg: "Hello, {{ name | default('Ramesh') }}"
     
-  # # string to list
-  # - name: convert string to list
-  #   ansible.builtin.debug:
-  #     msg: "Technologies are: {{ technologies | split(',') }}"
+  # string to list
+  - name: convert string to list
+    ansible.builtin.debug:
+      msg: "Technologies are: {{ technologies | split(',') }}"
 
   # - name: convert map to list
   #   ansible.builtin.debug:
