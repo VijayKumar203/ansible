@@ -16,7 +16,7 @@
     ansible.builtin.command: useradd roboshop1
     register: user_create
     when: user_output.rc != 0
-    ignore_errors: true
+    # ignore_errors: true
 
   - name: print the user creation
     ansible.builtin.debug:
