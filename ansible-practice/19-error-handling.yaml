@@ -4,7 +4,7 @@
   become: yes
   tasks:
   - name: check user exist or not
-    ansible.builtin.command: id roboshop1
+    ansible.builtin.command: id roboshop
     register: user_output
     ignore_errors: true
 
@@ -13,10 +13,9 @@
       msg: "{{ user_output }}"
 
   - name: create user
-    ansible.builtin.command: useradd roboshop1
+    ansible.builtin.command: useradd roboshop
     register: user_create
     when: user_output.rc != 0
-    # ignore_errors: true
 
   - name: print the user creation
     ansible.builtin.debug:
