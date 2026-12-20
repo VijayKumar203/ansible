@@ -3,11 +3,11 @@
   connection: local
   vars_files:
     - ids.yaml
-  vars:
+  # vars:
     # we can pass instances through command line using -
     # ansible-playbook -i inventory.ini -e "instances=['mongodb','catalogue','user','cart']" 01-ec2-r53.yaml
-    instances:
-    - mongodb
+    # instances:
+    # - mongodb
     # - redis
     # - mysql
     # - rabbitmq
