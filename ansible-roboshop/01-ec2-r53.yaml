@@ -1,4 +1,4 @@
-- name: create ec2 instance and update r53 records
+- name: create ec2 instance and update Route-53 records
   hosts: local
   connection: local
   vars_files:
@@ -23,9 +23,9 @@
     loop: "{{ instances }}"
     register: ec2_output
 
-  - name: print the ec2_output
-    ansible.builtin.debug:
-      msg: "{{ ec2_output }}"
+  # - name: print the ec2_output
+  #   ansible.builtin.debug:
+  #     msg: "{{ ec2_output }}"
 
   - name: print public ip address
     ansible.builtin.debug:
