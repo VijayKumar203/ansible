@@ -89,7 +89,7 @@
   # - name: start and enable catalogue service
   #   ansible.builtin.service:
   #     name: catalogue
-  #     state: present
+  #     state: started
   #     enabled: yes
 
   - name: daemon reload enable and start service
