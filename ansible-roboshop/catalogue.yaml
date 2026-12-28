@@ -92,9 +92,9 @@
   #     state: started
   #     enabled: yes
 
-  - name: daemon reload enable and start service
+  - name: daemon reload enable and start catalogue service
     ansible.builtin.systemd_service:
       name: catalogue 
       daemon_reload: true
       enabled: yes
-      state: started
+      state: restarted
