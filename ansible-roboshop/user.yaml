@@ -51,6 +51,11 @@
     community.general.npm:
       path: /app
 
+  - name: copy user service file
+    ansible.builtin.copy:
+      src: user.service
+      dest: /etc/systemd/system/user.service
+
   - name: daemon reload enable and start service
     ansible.builtin.systemd_service:
       name: user 
