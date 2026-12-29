@@ -6,6 +6,8 @@
     component: "{{ item }}"
   roles:
   - "{{ component }}"
-  loop: "{{ components }}"
+  loop:
+  - mongodb
+  - catalogue
 
 # ansible-playbook -i inventory.ini project-main.yaml -e "component=mongodb"
