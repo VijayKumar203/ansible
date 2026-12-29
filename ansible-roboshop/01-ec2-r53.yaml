@@ -19,7 +19,7 @@
       executable: pip3.9
       name: "{{ item }}"
       state: present
-    become: true
+    become: yes
     loop:
     - botocore
     - boto3

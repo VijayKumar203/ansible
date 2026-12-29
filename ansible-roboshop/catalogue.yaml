@@ -47,7 +47,8 @@
     ansible.builtin.unarchive:
       src: /tmp/catalogue.zip
       dest: /app
-      # remote_src: yes # unarchive a file that is already on the remote machine
+      # If you are using a module and expect the file to exist on the remote , see the remote_src option
+      remote_src: yes # unarchive a file that is already on the remote machine
 
   - name: install dependencies
     community.general.npm:
