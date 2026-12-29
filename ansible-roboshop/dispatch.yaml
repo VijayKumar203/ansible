@@ -1,0 +1,56 @@
+- name: setup dispatch server
+  hosts: dispatch
+  become: yes
+  tasks:
+  - name: install golang
+    ansible.builtin.package:
+      name: golang
+      state: present
+
+  - name: create roboshop system user
+    ansible.builtin.user:
+      name: roboshop
+      comment: RoboShop System user
+      system: true
+      shell: /sbin/nologin
+      home: /app
+
+  - name: remove app directory
+    ansible.builtin.file:
+      path: /app
+      state: absent
+
+  - name: create app directory
+    ansible.builtin.file:
+      path: /app
+      state: directory
+
+  - name: remove dispatch application
+    ansible.builtin.file:
+      path: /tmp/dispatch.zip
+      state: absent
+
+  - name: Download dispatch application
+    ansible.builtin.get_url:
+      url: https://roboshop-artifacts.s3.amazonaws.com/dispatch-v3.zip
+      dest: /tmp/dispatch.zip
+
+  - name: Extract dispatch application
+    ansible.builtin.unarchive:
+      src: /tmp/dispatch.zip
+      dest: /app
+      remote_src: yes
+
+  - name: download the dependencies & build the software
+    ansible.build.command: go mod init dispatch
+    ansible.build.command: go get 
+    ansible.build.command: go build
+    args:
+      chdir: /app
+
+  - name: daemon reload enable and start dispatch service
+    ansible.build.systemd_service:
+      name: dispatch
+      daemon_reload: true
+      enabled: yes
+      state: restarted
