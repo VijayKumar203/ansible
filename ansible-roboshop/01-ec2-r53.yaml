@@ -14,14 +14,15 @@
   tasks:
 
   #  pip install botocore boto3
-  # - name: pip install botocore boto3
-  #   ansible.builtin.pip:
-  #     executable: pip3.9
-  #     name: "{{ item }}"
-  #     state: present
-  #   loop:
-  #   - botocore
-  #   - boto3
+  - name: pip install botocore boto3
+    ansible.builtin.pip:
+      become: yes
+      executable: pip3.9
+      name: "{{ item }}"
+      state: present
+    loop:
+    - botocore
+    - boto3
 
   - name: create ec2 instance
     amazon.aws.ec2_instance:
@@ -34,9 +35,9 @@
     loop: "{{ instances }}"
     register: ec2_output
 
-  - name: print the ec2_output
-    ansible.builtin.debug:
-      msg: "{{ ec2_output }}"
+  # - name: print the ec2_output
+  #   ansible.builtin.debug:
+  #     msg: "{{ ec2_output }}"
 
   # - name: print public ip address
   #   ansible.builtin.debug:
