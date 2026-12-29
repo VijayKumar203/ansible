@@ -44,6 +44,7 @@
   - name: download the dependencies & build the software
     ansible.builtin.command: go mod init dispatch
     ansible.builtin.command: go get
+    ansible.builtin.command: go build
     args:
       chdir: /app
 
