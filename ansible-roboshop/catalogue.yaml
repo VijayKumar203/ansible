@@ -69,34 +69,33 @@
       name: mongodb-mongosh
       state: present
 
-  # - name: connnect to mongodb catalogue
-  #   ansible.builtin.command: mongosh mongodb.vijaydev.me --quiet --eval "db.getMongo().getDBNames().indexOf('catalogue')"
-  #   register: catalogue_output
-
-# comment below code test above and below code seperately
-  - name: evaluate catalogue database
-    community.mongodb.mongodb_shell:
-      login_host: mongodb.vijaydev.me
-      eval: db.getMongo().getDBNames().indexOf('catalogue')
+  - name: connnect to mongodb catalogue
+    ansible.builtin.command: mongosh mongodb.vijaydev.me --quiet --eval "db.getMongo().getDBNames().indexOf('catalogue')"
     register: catalogue_output
+
+  # - name: evaluate catalogue database
+  #   community.mongodb.mongodb_shell:
+  #     login_host: mongodb.vijaydev.me
+  #     eval: db.getMongo().getDBNames().indexOf('catalogue')
+  #   register: catalogue_output
 
   - name: print catalogue output
     ansible.builtin.debug:
       msg: "{{ catalogue_output }}"
 
-  # - name: load products into mongodb
-  #   ansible.builtin.shell: mongosh --host mongodb.vijaydev.me </app/db/master-data.js
-  #   when: catalogue_output.stdout | int < 0
+  - name: load products into mongodb
+    ansible.builtin.shell: mongosh --host mongodb.vijaydev.me </app/db/master-data.js
+    when: catalogue_output.stdout | int < 0
 
-  # # - name: start and enable catalogue service
-  # #   ansible.builtin.service:
-  # #     name: catalogue
-  # #     state: started
-  # #     enabled: yes
-
-  # - name: daemon reload enable and start catalogue service
-  #   ansible.builtin.systemd:
-  #     name: catalogue 
-  #     daemon_reload: true
+  # - name: start and enable catalogue service
+  #   ansible.builtin.service:
+  #     name: catalogue
+  #     state: started
   #     enabled: yes
-  #     state: restarted
+
+  - name: daemon reload enable and start catalogue service
+    ansible.builtin.systemd:
+      name: catalogue 
+      daemon_reload: true
+      enabled: yes
+      state: restarted
