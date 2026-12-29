@@ -1,7 +1,6 @@
 - name: create ec2 instance and update Route-53 records
   hosts: local
   connection: local
-  become: yes
   vars_files:
     - ids.yaml
   # vars:
@@ -15,14 +14,14 @@
   tasks:
 
   #  pip install botocore boto3
-  - name: pip install botocore boto3
-    ansible.builtin.pip:
-      executable: pip3.9
-      name: "{{ item }}"
-      state: present
-    loop:
-    - botocore
-    - boto3
+  # - name: pip install botocore boto3
+  #   ansible.builtin.pip:
+  #     executable: pip3.9
+  #     name: "{{ item }}"
+  #     state: present
+  #   loop:
+  #   - botocore
+  #   - boto3
 
   - name: create ec2 instance
     amazon.aws.ec2_instance:
