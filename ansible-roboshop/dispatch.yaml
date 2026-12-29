@@ -50,20 +50,10 @@
     args:
       chdir: /app
 
-  # - name: download the dependencies & build the software
-  #   ansible.builtin.command: go mod init dispatch
-  #   args:
-  #     chdir: /app
-
-  # - name: get dependencies
-  #   ansible.builtin.command: go get
-  #   args:
-  #     chdir: /app
-
-  # - name: build the software
-  #   ansible.builtin.command: go build
-  #   args:
-  #     chdir: /app
+  - name: copy dispatch service file
+    ansible.builtin.copy:
+      src: dispatch.service
+      dest: /etc/systemd/system/dispatch.service
 
   - name: daemon reload enable and start dispatch service
     ansible.builtin.systemd_service:
