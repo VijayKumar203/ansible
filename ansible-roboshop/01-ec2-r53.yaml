@@ -16,7 +16,7 @@
   #  pip install botocore boto3
   - name: pip install botocore boto3
     ansible.builtin.pip:
-      become: yes
+      become: true
       executable: pip3.9
       name: "{{ item }}"
       state: present
