@@ -1,0 +1,3 @@
+MONGODB_HOST: mongodb.vijaydev.me
+REDIS_HOST: redis.vijaydev.me
+CATALOGUE_HOST: catalogue.vijaydev.me
