@@ -64,6 +64,7 @@
   - name: check mysql data is imported or not
     ansible.builtin.command: mysql -h mysql.vijaydev.me -uroot -pRoboShop@1 -e 'use cities'
     register: data_loaded_output
+    ignore_errors: true
     # Check output and the change the code
 
   - name: import shipping data into mysql
