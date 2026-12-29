@@ -1,6 +1,7 @@
 - name: create ec2 instance and update Route-53 records
   hosts: local
   connection: local
+  become: yes
   vars_files:
     - ids.yaml
   # vars:
