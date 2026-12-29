@@ -2,7 +2,10 @@
   hosts: local
   connection: local
   become: yes
+  vars:
+    component: "{{ item }}"
   roles:
   - "{{ component }}"
+  loop: "{{ components }}"
 
 # ansible-playbook -i inventory.ini project-main.yaml -e "component=mongodb"
