@@ -73,7 +73,7 @@
 
   # pip install PyMySQL
   - name: pip install PyMySQL
-    ansible.builtin.package:
+    ansible.builtin.pip:
       executable: pip3.9
       name: PyMySQL
       state: present
