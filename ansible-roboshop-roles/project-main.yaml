@@ -1,4 +1,4 @@
-- name: "setup {{ component }} server"
+- name: "setup server"
   hosts: local
   connection: local
   become: yes
