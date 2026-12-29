@@ -42,9 +42,11 @@
       remote_src: yes
 
   - name: download the dependencies & build the software
-    ansible.build.command: go mod init dispatch
-    ansible.build.command: go get 
-    ansible.build.command: go build
+    ansible.build.command: "{{ item }}"
+    loop:
+    - go mod init dispatch
+    - go get
+    - go build
     args:
       chdir: /app
 
