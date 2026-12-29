@@ -67,6 +67,10 @@
     ignore_errors: true
     # Check output and the change the code
 
+  - name: print the data_loaded_output
+    ansible.builtin.debug:
+      msg: "{{ data_loaded_output }}"
+
   - name: import shipping data into mysql
     community.mysql.mysql_db:
       state: import
@@ -79,7 +83,7 @@
     - /app/db/schema.sql
     - /app/db/app-user.sql 
     - /app/db/master-data.sql
-    when: 
+    # when: 
 
   - name: daemon reload enable and start
     ansible.builtin.systemd_service:
