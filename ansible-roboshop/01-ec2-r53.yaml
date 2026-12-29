@@ -13,15 +13,16 @@
     # - mysql
     # - rabbitmq
   tasks:
+  
   #  pip install botocore boto3
-  - name: pip install botocore boto3
-    ansible.builtin.pip:
-      executable: pip3.9
-      name: "{{ item }}"
-      state: present
-    loop:
-    - botocore
-    - boto3
+  # - name: pip install botocore boto3
+  #   ansible.builtin.pip:
+  #     executable: pip3.9
+  #     name: "{{ item }}"
+  #     state: present
+  #   loop:
+  #   - botocore
+  #   - boto3
 
   - name: create ec2 instance
     amazon.aws.ec2_instance:
