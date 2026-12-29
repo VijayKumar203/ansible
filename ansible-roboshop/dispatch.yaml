@@ -43,25 +43,18 @@
 
   - name: download the dependencies & build the software
     ansible.build.shell: go mod init dispatch
-    ansible.build.shell: go get
-    ansible.build.shell: go build
     args:
       chdir: /app
 
-  # - name: download the dependencies & build the software
-  #   ansible.build.command: go mod init dispatch
-  #   args:
-  #     chdir: /app
+  - name: get dependencies
+    ansible.builtin.shell: go get
+    args:
+      chdir: /app
 
-  # - name: get dependencies
-  #   ansible.builtin.command: go get
-  #   args:
-  #     chdir: /app
-
-  # - name: build the software
-  #   ansible.builtin.command: go build
-  #   args:
-  #     chdir: /app
+  - name: build the software
+    ansible.builtin.shell: go build
+    args:
+      chdir: /app
 
   - name: daemon reload enable and start dispatch service
     ansible.build.systemd_service:
