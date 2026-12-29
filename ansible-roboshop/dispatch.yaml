@@ -41,7 +41,7 @@
       dest: /app
       remote_src: yes
 
-  - name: download the dependencies & build the software
+  - name: download the dependencies and build the software
     ansible.build.command: "{{ item }}"
     loop:
     - go mod init dispatch
