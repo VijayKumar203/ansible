@@ -1,0 +1,23 @@
+- name: app setup
+  ansible.builtin.import_role:
+    name: common
+    tasks_from: app-setup.yaml
+
+- name: install golang
+  ansible.builtin.package:
+    name: golang
+    state: present
+
+- name: download the dependencies & build the software
+  ansible.builtin.shell: "{{ item }}"
+  loop:
+  - go mod init dispatch
+  - go get
+  - go build
+  args:
+    chdir: /app
+
+- name: system setup
+  ansible.builtin.import_role:
+    name: common
+    tasks_from: system-setup.yaml

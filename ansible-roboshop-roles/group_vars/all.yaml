@@ -1,3 +1,10 @@
 MONGODB_HOST: mongodb.vijaydev.me
-REDIS_HOST: redis.vijaydev.me
 CATALOGUE_HOST: catalogue.vijaydev.me
+REDIS_HOST: redis.vijaydev.me
+USER_HOST: user.vijaydev.me
+CART_HOST: cart.vijaydev.me
+MYSQL_HOST: mysql.vijaydev.me
+SHIPPING_HOST: shipping.vijaydev.me
+RABBITMQ_HOST: rabbitmq.vijaydev.me
+PAYMENT_HOST: payment.vijaydev.me
+DISPATCH_HOST: dispatch.vijaydev.me
