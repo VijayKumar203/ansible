@@ -4,4 +4,4 @@
   become: yes
   roles:
   - include-import
-  - catalogue
+  - mysql
