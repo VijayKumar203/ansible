@@ -2,5 +2,5 @@
   hosts: local
   conncetion: local
   become: yes
-  role:
+  roles:
   - include-import
